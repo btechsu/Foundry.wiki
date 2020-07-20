@@ -1,17 +1,37 @@
 <p>
-  <a href="https://bths.social">
-    <img alt="Logo" src="https://bths.edu/pics/header_logo.png" width="100" />
-  </a>
-</p>
-<p>
   <a href="https://app.netlify.com/sites/foundry-dev/deploys" target="_blank">
     <img src="https://api.netlify.com/api/v1/badges/18439ca7-a095-40f4-b3d3-b943fb1bc67b/deploy-status" alt="Netlify status" />
   </a>
   <a href="https://deepscan.io/dashboard#view=project&tid=9434&pid=12754&bid=201901"><img src="https://deepscan.io/api/teams/9434/projects/12754/branches/201901/badge/grade.svg" alt="DeepScan grade"></a>
 </p>
 <h1>
-  Foundry official developer documentation <a href="https://app.netlify.com/sites/foundry-dev/deploys" target="_blank">
+  Official Foundry developer documentation
 </h1>
-<p>
-  The official documentation for Brooklyn Tech's premier student platform., built with <a href="https://www.gatsbyjs.org" target="_blank">Gatsby</a> and hosted with <a href="https://www.netlify.com" target="_blank">Netlify</a>.
-</p>
+<p>The following documentation is designed to aid the developing process of future developers that work on the Foundry site. When adding, deleting, or updating new features, please strictly follow these guidelines. The Foundry team has a put a lot of time into the creation of these rules so you don't have to.</p>
+
+***
+- **Getting Started**
+  - [Stack]
+  - [Environment]
+  - [File Structure]
+  - [Javascript Styling]
+- **Styling**
+  - [Structure]
+  - [Grid]
+  - [Styling Components]
+- **Components**
+  - [Firebase]
+  - [App]
+  - [Layouts]
+
+[Stack]: https://google.com
+[File Structure]: https://google.com
+[Environment]: https://google.com
+<!-- https://standardjs.com -->
+[Javascript Styling]: https://google.com
+[Structure]: https://google.com
+[Grid]: https://google.com
+[Styling Components]: https://google.com
+[Firebase]: https://google.com
+[App]: https://google.com
+[Layouts]: https://google.com
