@@ -1,15 +1,15 @@
-- **Getting Started**
+**Getting Started**
   - [Stack]
   - [Environment]
   - [File Structure]
   - [Javascript Styling]
 
-- **Styling**
+**Styling**
   - [Structure]
   - [Grid]
   - [Styling Components]
 
-- **Components**
+**Components**
   - [Firebase]
   - [App]
   - [Layouts]
