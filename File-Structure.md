@@ -13,6 +13,7 @@ For these directories, you can import files from them with these short names:
 | @utils      | src/utils               |
 | @app        | src/components/App      |
 | @Firebase   | src/components/Firebase |
+
 These can always be changed in the `gatsby-node.js` file.
 
 ## 🧐 Structure:
