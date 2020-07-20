@@ -22,7 +22,7 @@ Prismic is a Content Management System, a tool for editing online content. Also 
 ### Netlify (https://www.netlify.com)
 Netlify works by connecting a GitHub repository to pull the source code, then it typically runs a build process to pre-render all of your pages in static HTML. The resulting HTML, CSS, and JS are then deployed and distributed across a large number of content delivery networks. When a visitor tries to access your website, it automatically chooses the data center closest to you and serves you the static files.  
 
-### Google Analytics (https://marketingplatform.google.com/about/analytics/)
+### Google Analytics (https://marketingplatform.google.com/about/analytics)
 Google Analytics is a web analytics service offered by Google that tracks and reports website traffic, currently as a platform inside the Google Marketing Platform brand.
 
 ### SendGrid (https://sendgrid.com)
