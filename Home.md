@@ -25,7 +25,7 @@
   - [Layouts]
 
 [Stack]: https://github.com/btechsu/Foundry/wiki/Stack
-[File Structure]: https://google.com
+[File Structure]: https://github.com/btechsu/Foundry/wiki/File-Structure
 [Environment]: https://github.com/btechsu/Foundry/wiki/Environment
 <!-- https://standardjs.com -->
 [Javascript Styling]: https://google.com
