@@ -26,7 +26,7 @@ The Foundry uses the same rules as https://standardjs.com/rules.html and the Gat
 - **Add spaces** inside single line blocks.
 
 ## Import order
-When importing components, import them in groups. You can define a group with a comment right before the import. Sort the imports that are in the groups in order of importance. The higher the import is to the first line, the more important it is. `import React from 'react';` will _always_ be the first line (unless it's not needed).
+When importing components, import them in groups. You can define a group with a comment right before the import. Sort the imports that are in the groups in order of importance. The higher the import is to the first line, the more important it is. `import React from 'react';` will _always_ be the first line (unless it's not needed). Local components should be imported last after everything.
 #### ✅ Correct
 ```js
 import React from 'react';
